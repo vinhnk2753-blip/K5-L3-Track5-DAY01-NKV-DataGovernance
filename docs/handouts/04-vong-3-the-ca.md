@@ -12,6 +12,6 @@ Với mỗi thẻ, ghi: thiếu **một người, một quy tắc hay một bư�
 
 | Ca | Thiếu gì | Chuỗi đứt ở đâu | Bằng chứng trong thẻ |
 |---|---|---|---|
-| Tàu sao Hỏa | | | |
-| London Whale | | | |
-| Robodebt | | | |
+| Tàu sao Hỏa | Thiếu một bước kiểm tra đối chiếu đơn vị, quy tắc leo thang bất thường bắt buộc và một người chịu trách nhiệm chốt xử lý. | Đứt ở mắt xích `có người thấy → quyết định chính thức`. | Sai lệch đơn vị (lbf·s vs N·s) đã được nhận thấy từ tháng 4/1999, nhưng chỉ trao đổi qua email và không vào quy trình xử lý bất thường chính thức; tàu bị mất khi tiến vào quỹ đạo sao Hỏa. |
+| London Whale | Thiếu một bước kiểm tra (cổng chặn trước khi đưa vào dùng) xác nhận điều kiện phê duyệt đã xong, và một người có quyền chặn/dừng triển khai. | Đứt ở điểm kiểm soát điều kiện → `quyết định chính thức` (điều kiện chưa xong vẫn đưa vào dùng; nhập tay bảng tính lỗi công thức không bị chặn). | Mô hình được duyệt kèm điều kiện xây CSDL nạp tự động nhưng vẫn dùng khi điều kiện chưa xong; nhập tay vào bảng tính có lỗi công thức làm rủi ro hiện ra thấp hơn thực tế; lỗ ít nhất 6,2 tỷ USD. |
+| Robodebt | Thiếu một bước kiểm tra/thẩm định tính hợp pháp của công thức tự động với luật, và một người chịu trách nhiệm ký duyệt/dừng hệ thống. | Đứt ở mắt xích `lỗi tồn tại → có người thấy → quyết định chính thức` (cách tính trái luật chạy nhiều năm trước khi có quyết định dừng chính thức). | Hệ thống tự động lấy trung bình thu nhập trong khi luật tính theo thu nhập thực từng kỳ, chạy nhiều năm trước khi bị dừng; hoàn 746 triệu đô la Úc cho ~381.000 người, tổng nợ xóa/giảm 1,751 tỷ đô la Úc. |
